@@ -15,6 +15,6 @@ from there only <br>
  LINK 6 : <br>
  MY PORTFOLIO : https://asthatapriya.github.io/portfolio/ <br><br>
  LINK 7 : <br>
- SMARTCITY COMPLAINT PORTAL : https://smartcity-portal.netlify.app
+ SMARTCITY COMPLAINT PORTAL : https://smartcity-portal.netlify.app  <br><br>
  LINK 7 : <br>
  TECH QUIZ WEBSITE : https://asthatapriya.github.io/Tech-Quiz-Website/
